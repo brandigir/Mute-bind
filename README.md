@@ -28,3 +28,7 @@
 
 
 для запуска нужно: скачать .exe из вкладки Releases / Tags и запустить от имени пользователя без установки
+
+
+**Скриншот V1.4**
+<img width="511" height="642" alt="изображение" src="https://github.com/user-attachments/assets/de24fb16-f8ff-4db9-a962-dfd626619392" />
